@@ -73,7 +73,10 @@ nav a {
   text-align: center;
   background:
     linear-gradient(rgba(4, 10, 25, 0.42), rgba(4, 10, 25, 0.94)),
-    var(--hero-image, url("https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=1800&q=85"))
+    var(
+        --hero-image,
+        url("https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=1800&q=85")
+      )
       center 45% / cover;
 }
 
