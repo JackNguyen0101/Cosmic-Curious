@@ -73,8 +73,40 @@ nav a {
   text-align: center;
   background:
     linear-gradient(rgba(4, 10, 25, 0.42), rgba(4, 10, 25, 0.94)),
-    url("https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=1800&q=85")
+    var(--hero-image, url("https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=1800&q=85"))
       center 45% / cover;
+}
+
+body[data-article="orbits"] {
+  --hero-image: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="universe"] {
+  --hero-image: url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="black-holes"] {
+  --hero-image: url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="time"] {
+  --hero-image: url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="light"] {
+  --hero-image: url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="gravity"] {
+  --hero-image: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="moon"] {
+  --hero-image: url("https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="jupiter"] {
+  --hero-image: url("https://images.unsplash.com/photo-1614732484003-ef9881555dc3?auto=format&fit=crop&w=1800&q=85");
 }
 
 .hero-content {
