@@ -1,0 +1,468 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+:root {
+  color-scheme: dark;
+  --bg: #080d1b;
+  --panel: #111a2d;
+  --text: #f4f7ff;
+  --muted: #aab6ce;
+  --accent: #8be9fd;
+  --accent2: #b9a2ff;
+  --line: rgba(255, 255, 255, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 75% 0%, #18264a 0, transparent 38%), var(--bg);
+  color: var(--text);
+  font:
+    16px/1.6 "DM Sans",
+    sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.wrap {
+  width: min(1100px, calc(100% - 40px));
+  margin: auto;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: rgba(8, 13, 27, 0.88);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+}
+
+nav {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 700;
+  letter-spacing: 0;
+  font-size: 1.2rem;
+  white-space: nowrap;
+}
+
+.brand span {
+  color: var(--accent);
+}
+
+.navlinks {
+  display: flex;
+  gap: 24px;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.navlinks a:hover,
+.navlinks a[aria-current="location"] {
+  color: var(--text);
+}
+
+.hero {
+  padding: 86px 0 66px;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2.7rem, 5rem, 5.4rem);
+  line-height: 1.02;
+  margin: 16px 0 20px;
+}
+
+.hero h1 em {
+  font-style: normal;
+  color: var(--accent2);
+}
+
+.hero p {
+  max-width: 590px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 700;
+  border: 1px solid var(--line);
+}
+
+.primary {
+  background: var(--accent);
+  color: #07111c;
+  border-color: transparent;
+}
+
+.primary:hover {
+  background: #b1f2ff;
+}
+
+.secondary {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.secondary:hover {
+  border-color: rgba(139, 233, 253, 0.55);
+}
+
+.orbit {
+  height: 320px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.sun {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 35% 30%,
+    #fff4c4,
+    #ffbd66 45%,
+    #e96c43 75%
+  );
+  box-shadow:
+    0 0 45px #ffb35c66,
+    0 0 100px #ff8c3c22;
+  animation: breathe 5s ease-in-out infinite;
+}
+
+.ring {
+  position: absolute;
+  border: 1px solid #8be9fd45;
+  border-radius: 50%;
+  transform: rotate(-25deg);
+}
+
+.r1 {
+  width: 220px;
+  height: 120px;
+}
+
+.r2 {
+  width: 310px;
+  height: 190px;
+  transform: rotate(35deg);
+  border-color: #b9a2ff40;
+}
+
+.planet {
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #8be9fd, #4876ce);
+  top: 74px;
+  right: 40px;
+  box-shadow: 0 0 20px #8be9fd55;
+  animation: drift 12s ease-in-out infinite alternate;
+}
+
+.star {
+  position: absolute;
+  color: #fff;
+  opacity: 0.8;
+}
+
+.s1 {
+  top: 22px;
+  left: 30px;
+}
+.s2 {
+  right: 12px;
+  bottom: 45px;
+}
+.s3 {
+  left: 60px;
+  bottom: 24px;
+}
+
+section {
+  padding: 42px 0;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.section-head h2,
+.question h2 {
+  font-family: "Space Grotesk", sans-serif;
+  margin: 6px 0 0;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+
+.section-head p {
+  color: var(--muted);
+  margin: 0;
+  max-width: 420px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: linear-gradient(145deg, var(--panel), #0d1424);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+  transition:
+    transform 0.2s,
+    border-color 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: #8be9fd66;
+}
+
+.art {
+  height: 150px;
+  display: grid;
+  place-items: center;
+  font-size: 3.5rem;
+  background: radial-gradient(circle at 50% 55%, #293b68, #111a2d 70%);
+}
+
+.art.physics {
+  background: radial-gradient(circle at 50% 55%, #49316b, #111a2d 70%);
+}
+
+.art.whatif {
+  background: radial-gradient(circle at 50% 55%, #244e58, #111a2d 70%);
+}
+
+.cardbody {
+  padding: 20px;
+}
+
+.tag {
+  color: var(--accent);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.card h3 {
+  margin: 8px 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.2rem;
+  line-height: 1.3;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 0.94rem;
+  margin: 0;
+}
+
+.read {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--accent);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.read:hover {
+  color: #c5f6ff;
+}
+
+.question {
+  margin: 36px 0 70px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: linear-gradient(110deg, #172642, #111a2d);
+}
+
+.question h2 {
+  margin: 4px 0 10px;
+}
+
+.question p {
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+
+.question input {
+  width: min(100%, 520px);
+  min-height: 46px;
+  background: #080d1b;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 10px 12px;
+  color: var(--text);
+  font: inherit;
+}
+
+.question button {
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+.answer {
+  margin-top: 14px;
+  color: var(--accent);
+  font-weight: 600;
+  min-height: 1.5em;
+}
+
+.answer a {
+  display: inline-block;
+  margin-left: 8px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  padding: 28px 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+@keyframes breathe {
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes drift {
+  to {
+    transform: translate(-16px, 12px);
+  }
+}
+
+@media (max-width: 760px) {
+  .navlinks {
+    gap: 14px;
+    font-size: 0.82rem;
+  }
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 60px 0 38px;
+    gap: 10px;
+  }
+  .orbit {
+    height: 250px;
+    order: -1;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .section-head {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 460px) {
+  .wrap {
+    width: min(100% - 32px, 1100px);
+  }
+  nav {
+    min-height: 64px;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 0;
+  }
+  .navlinks {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+  .question {
+    padding: 22px 18px;
+  }
+  .question input {
+    width: 100%;
+  }
+  .question button {
+    margin: 10px 0 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
