@@ -112,6 +112,22 @@ body[data-article="jupiter"] {
   --hero-image: url("https://images.unsplash.com/photo-1614732484003-ef9881555dc3?auto=format&fit=crop&w=1800&q=85");
 }
 
+body[data-article="sun"] {
+  --hero-image: url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="black-hole-fall"] {
+  --hero-image: url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="gravity-double"] {
+  --hero-image: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="rings"] {
+  --hero-image: url("https://images.unsplash.com/photo-1614732484003-ef9881555dc3?auto=format&fit=crop&w=1800&q=85");
+}
+
 .hero-content {
   max-width: 850px;
 }
@@ -229,6 +245,54 @@ main p {
 .sources li {
   color: #aebbd0;
   margin: 8px 0;
+}
+
+.related {
+  border-top: 1px solid #26364e;
+  margin-top: 45px;
+  padding-top: 25px;
+}
+
+.related h3 {
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.related-card {
+  display: block;
+  background: #111d32;
+  border: 1px solid #263c5d;
+  border-radius: 8px;
+  padding: 16px 18px;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.related-card:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.related-card span {
+  display: block;
+  color: var(--accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.related-card strong {
+  display: block;
+  margin-top: 4px;
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
 }
 
 .back-link {
