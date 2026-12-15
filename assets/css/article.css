@@ -128,6 +128,18 @@ body[data-article="rings"] {
   --hero-image: url("https://images.unsplash.com/photo-1614732484003-ef9881555dc3?auto=format&fit=crop&w=1800&q=85");
 }
 
+body[data-article="sky"] {
+  --hero-image: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="absolute-zero"] {
+  --hero-image: url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1800&q=85");
+}
+
+body[data-article="antimatter"] {
+  --hero-image: url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1800&q=85");
+}
+
 .hero-content {
   max-width: 850px;
 }

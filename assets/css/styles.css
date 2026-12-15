@@ -456,21 +456,28 @@ footer {
   }
 }
 
-.grid.grid-four {
-  grid-template-columns: repeat(4, 1fr);
-  margin-top: 18px;
+.page-intro {
+  padding: 64px 0 8px;
 }
 
-@media (max-width: 1000px) {
-  .grid.grid-four {
-    grid-template-columns: repeat(2, 1fr);
-  }
+.page-intro h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1.1;
+  margin: 14px 0;
 }
 
-@media (max-width: 760px) {
-  .grid.grid-four {
-    grid-template-columns: 1fr;
-  }
+.page-intro p {
+  max-width: 620px;
+  color: var(--muted);
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.more {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
 }
 
 @media (prefers-reduced-motion: reduce) {
