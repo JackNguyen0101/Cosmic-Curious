@@ -456,6 +456,23 @@ footer {
   }
 }
 
+.grid.grid-four {
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 18px;
+}
+
+@media (max-width: 1000px) {
+  .grid.grid-four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .grid.grid-four {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

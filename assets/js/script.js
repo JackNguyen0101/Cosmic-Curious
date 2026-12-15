@@ -23,7 +23,7 @@ questionForm?.addEventListener("submit", (event) => {
   let topic = "physics";
 
   if (earthQuestion) {
-    destination = "earth_stop_spinning.html";
+    destination = "articles/earth_stop_spinning.html";
     destinationLabel = "Read the Earth article";
     topic = "what-if";
   } else if (
