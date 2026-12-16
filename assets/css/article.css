@@ -1,10 +1,12 @@
 :root {
   color-scheme: dark;
-  --bg: #080d19;
-  --text: #e8edf7;
-  --muted: #c0cce0;
-  --accent: #75c7ff;
-  --line: #202b40;
+  --bg: #081117;
+  --text: #f3f2eb;
+  --muted: #bdc9c7;
+  --accent: #e2b873;
+  --accent2: #a9cdc5;
+  --panel: #111e26;
+  --line: rgba(224, 235, 230, 0.15);
 }
 
 * {
@@ -14,7 +16,9 @@
 }
 
 body {
-  background: var(--bg);
+  background:
+    radial-gradient(ellipse at 75% 0%, rgba(35, 75, 76, 0.18), transparent 34%),
+    var(--bg);
   color: var(--text);
   font:
     16px/1.8 "DM Sans",
@@ -38,9 +42,14 @@ a:focus-visible {
 }
 
 header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
   min-height: 72px;
   padding: 16px max(5%, calc((100% - 1100px) / 2));
   border-bottom: 1px solid var(--line);
+  background: rgba(8, 17, 23, 0.92);
+  backdrop-filter: blur(16px);
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -48,7 +57,7 @@ header {
 }
 
 .logo {
-  color: #fff;
+  color: var(--text);
   font:
     700 1.2rem "Space Grotesk",
     sans-serif;
@@ -61,87 +70,93 @@ nav {
 }
 
 nav a {
-  color: #c6d2e5;
+  color: var(--muted);
   font-size: 0.9rem;
 }
 
+nav a:hover {
+  color: var(--text);
+}
+
 .hero {
-  min-height: 390px;
-  padding: 72px 20px;
+  min-height: 430px;
+  padding: 72px max(24px, calc((100% - 1100px) / 2));
   display: grid;
-  place-items: center;
-  text-align: center;
+  align-items: center;
+  isolation: isolate;
+  text-align: left;
   background:
-    linear-gradient(rgba(4, 10, 25, 0.42), rgba(4, 10, 25, 0.94)),
-    var(
-        --hero-image,
-        url("https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=1800&q=85")
-      )
-      center 45% / cover;
+    linear-gradient(90deg, rgba(5, 12, 16, 0.88), rgba(5, 12, 16, 0.35)),
+    var(--hero-image) center 45% / cover;
 }
 
 body[data-article="orbits"] {
-  --hero-image: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_during_Equinox.jpg?width=1800");
 }
 
 body[data-article="universe"] {
-  --hero-image: url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_ultra_deep_field_high_rez.jpg?width=1800");
 }
 
 body[data-article="black-holes"] {
-  --hero-image: url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87_crop_max_res.jpg?width=1800");
 }
 
 body[data-article="time"] {
-  --hero-image: url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/International_Space_Station_after_undocking_of_STS-132.jpg?width=1800");
 }
 
 body[data-article="light"] {
-  --hero-image: url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?width=1800");
 }
 
 body[data-article="gravity"] {
-  --hero-image: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Bruce_McCandless_II_during_EVA_in_1984.jpg?width=1800");
 }
 
 body[data-article="moon"] {
-  --hero-image: url("https://images.unsplash.com/photo-1614728894747-a83421e2b9c9?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/FullMoon2010.jpg?width=1800");
 }
 
 body[data-article="jupiter"] {
-  --hero-image: url("https://images.unsplash.com/photo-1614732484003-ef9881555dc3?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Jupiter_and_its_shrunken_Great_Red_Spot.jpg?width=1800");
 }
 
 body[data-article="sun"] {
-  --hero-image: url("https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?width=1800");
 }
 
 body[data-article="black-hole-fall"] {
-  --hero-image: url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87_crop_max_res.jpg?width=1800");
 }
 
 body[data-article="gravity-double"] {
-  --hero-image: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Earth_seen_from_Apollo_17.jpg?width=1800");
+}
+
+body[data-article="earth-stop-spinning"] {
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Earth_seen_from_Apollo_17.jpg?width=1800");
 }
 
 body[data-article="rings"] {
-  --hero-image: url("https://images.unsplash.com/photo-1614732484003-ef9881555dc3?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_during_Equinox.jpg?width=1800");
 }
 
 body[data-article="sky"] {
-  --hero-image: url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?width=1800");
 }
 
 body[data-article="absolute-zero"] {
-  --hero-image: url("https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Boomerang_nebula.jpg?width=1800");
 }
 
 body[data-article="antimatter"] {
-  --hero-image: url("https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=1800&q=85");
+  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/STS-134_closeup_of_AMS-02_in_space_shuttle_Endeavour%27s_payload_bay.jpg?width=1800");
 }
 
 .hero-content {
   max-width: 850px;
+  width: 100%;
 }
 
 .category {
@@ -155,46 +170,48 @@ body[data-article="antimatter"] {
 h1,
 h2,
 h3 {
-  font-family: "Space Grotesk", sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
   line-height: 1.25;
 }
 
 h1 {
-  font-size: clamp(2.25rem, 5vw, 3.6rem);
+  font-size: 3.6rem;
   margin: 20px 0;
-  color: #fff;
+  color: var(--text);
 }
 
 .subtitle {
-  color: #d0d9e9;
+  color: var(--text);
   font-size: 1.1rem;
   max-width: 650px;
-  margin: auto;
+  margin: 0;
 }
 
 .article-meta {
   margin-top: 25px;
-  color: #aab7cc;
+  color: var(--muted);
   font-size: 0.84rem;
 }
 
 main {
   max-width: 820px;
+  width: 100%;
   margin: 65px auto;
   padding: 0 24px;
 }
 
 .intro {
   font-size: 1.18rem;
-  color: #d6e2f2;
-  border-left: 3px solid #53b9ff;
+  color: var(--text);
+  border-left: 3px solid var(--accent);
   padding-left: 22px;
   margin-bottom: 40px;
 }
 
 main h2 {
-  color: #fff;
-  font-size: 1.75rem;
+  color: var(--text);
+  font-size: 1.85rem;
   margin: 45px 0 15px;
 }
 
@@ -204,8 +221,8 @@ main p {
 }
 
 .fact-box {
-  background: #111d32;
-  border: 1px solid #263c5d;
+  background: var(--panel);
+  border: 1px solid var(--line);
   border-radius: 8px;
   padding: 25px;
   margin: 30px 0;
@@ -217,19 +234,20 @@ main p {
 }
 
 .fact-number {
-  color: #fff;
+  color: var(--text);
   font-size: 1.9rem;
   font-weight: 700;
   margin: 5px 0;
 }
 
 .highlight {
-  color: #83d4ff;
+  color: var(--accent2);
   font-weight: 700;
 }
 
 .conclusion {
-  background: linear-gradient(135deg, #102541, #142e4a);
+  background: linear-gradient(135deg, #172b2e, #111e26);
+  border: 1px solid var(--line);
   padding: 30px;
   border-radius: 8px;
   margin-top: 45px;
@@ -240,13 +258,13 @@ main p {
 }
 
 .sources {
-  border-top: 1px solid #26364e;
+  border-top: 1px solid var(--line);
   margin-top: 45px;
   padding-top: 25px;
 }
 
 .sources h3 {
-  color: #fff;
+  color: var(--text);
   margin-bottom: 12px;
 }
 
@@ -255,18 +273,18 @@ main p {
 }
 
 .sources li {
-  color: #aebbd0;
+  color: var(--muted);
   margin: 8px 0;
 }
 
 .related {
-  border-top: 1px solid #26364e;
+  border-top: 1px solid var(--line);
   margin-top: 45px;
   padding-top: 25px;
 }
 
 .related h3 {
-  color: #fff;
+  color: var(--text);
   margin-bottom: 14px;
 }
 
@@ -278,8 +296,8 @@ main p {
 
 .related-card {
   display: block;
-  background: #111d32;
-  border: 1px solid #263c5d;
+  background: var(--panel);
+  border: 1px solid var(--line);
   border-radius: 8px;
   padding: 16px 18px;
   color: var(--text);
@@ -303,7 +321,7 @@ main p {
 .related-card strong {
   display: block;
   margin-top: 4px;
-  font-family: "Space Grotesk", sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-weight: 600;
 }
 
@@ -316,7 +334,7 @@ footer {
   border-top: 1px solid var(--line);
   padding: 28px 20px;
   text-align: center;
-  color: #8795aa;
+  color: var(--muted);
   font-size: 0.84rem;
 }
 
@@ -328,12 +346,16 @@ footer {
   }
 
   nav {
-    gap: 18px;
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    font-size: 0.82rem;
   }
 
   .hero {
-    min-height: 350px;
-    padding: 56px 20px;
+    min-height: 340px;
+    padding: 48px 20px;
   }
 
   main {
