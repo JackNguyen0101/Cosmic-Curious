@@ -15,17 +15,30 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../assets/css/article.css" />
+    <meta name="theme-color" content="#081117" />
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="canonical" href="https://jacknguyen0101.github.io/Cosmic-Curious/articles/why_sky_blue.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Cosmic Curious" />
+    <meta property="og:title" content="Why Is the Sky Blue? | Cosmic Curious" />
+    <meta property="og:description" content="Why is the sky blue and sunset red? Learn how Rayleigh scattering works, why the sky is not violet, and why Mars has a very different sky." />
+    <meta property="og:url" content="https://jacknguyen0101.github.io/Cosmic-Curious/articles/why_sky_blue.html" />
+    <meta property="og:image" content="https://jacknguyen0101.github.io/Cosmic-Curious/assets/images/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Cosmic Curious: space, physics and big what-if questions" />
+    <meta name="twitter:card" content="summary_large_image" />
   </head>
   <body data-article="sky">
+    <a class="skip-link" href="#main">Skip to content</a>
     <header>
-      <a class="logo" href="../index.html">COSMIC CURIOUS</a>
+      <a class="logo" href="../index.html">COSMIC<span>CURIOUS</span></a>
       <nav aria-label="Main navigation">
         <a href="../index.html">Home</a>
         <a href="../index.html#space">Space</a>
         <a href="../index.html#physics">Physics</a>
         <a href="../index.html#whatif">What If?</a>
         <a href="../articles.html">All articles</a>
-        <a href="../credits.html">Image credits</a>
       </nav>
     </header>
     <section class="hero">
@@ -39,7 +52,7 @@
         <div class="article-meta">Cosmic Curious · 4 minute read</div>
       </div>
     </section>
-    <main>
+    <main id="main">
       <div class="intro">
         On a clear day the sky is a deep, even blue. At sunset the same sky
         turns orange and red. A popular myth says the sky is blue because it
@@ -73,6 +86,36 @@
         is sunlight that the atmosphere has bounced toward you, and it is rich
         in blue.
       </p>
+      <figure class="diagram">
+        <svg viewBox="0 0 520 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sky-t sky-d" font-family="DM Sans, Arial, sans-serif">
+          <title id="sky-t">How air molecules scatter blue light toward you</title>
+          <desc id="sky-d">Sunlight enters the atmosphere and meets an air molecule. Blue light is scattered in many directions, including toward an observer on the ground, while red light keeps going mostly straight.</desc>
+          <defs>
+            <marker id="sky-ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7cc0f5"/></marker>
+            <marker id="sky-ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#f08a5d"/></marker>
+          </defs>
+          <rect x="0" y="105" width="520" height="140" fill="#7cc0f5" fill-opacity="0.07"/>
+          <line x1="0" y1="105" x2="520" y2="105" stroke="#7cc0f5" stroke-opacity="0.35" stroke-dasharray="5 5"/>
+          <text x="12" y="132" font-size="19" fill="#a9b9b6">Atmosphere</text>
+          <rect x="0" y="245" width="520" height="55" fill="#12212a"/>
+          <circle cx="52" cy="38" r="22" fill="#e8b95f"/>
+          <text x="84" y="45" font-size="19" fill="#f3f2eb">Sunlight (all colors)</text>
+          <line x1="68" y1="55" x2="212" y2="164" stroke="#f3dfae" stroke-width="4"/>
+          <line x1="226" y1="171" x2="426" y2="226" stroke="#7cc0f5" stroke-width="3" marker-end="url(#sky-ab)"/>
+          <line x1="224" y1="162" x2="288" y2="128" stroke="#7cc0f5" stroke-width="2" marker-end="url(#sky-ab)"/>
+          <line x1="218" y1="160" x2="214" y2="122" stroke="#7cc0f5" stroke-width="2" marker-end="url(#sky-ab)"/>
+          <line x1="212" y1="174" x2="168" y2="222" stroke="#7cc0f5" stroke-width="2" marker-end="url(#sky-ab)"/>
+          <line x1="224" y1="174" x2="314" y2="238" stroke="#f08a5d" stroke-width="3" marker-end="url(#sky-ar)"/>
+          <circle cx="218" cy="168" r="8" fill="#d9f0ff" stroke="#7cc0f5" stroke-width="2"/>
+          <text x="505" y="158" text-anchor="end" font-size="19" fill="#7cc0f5">Blue is scattered</text>
+          <text x="505" y="182" text-anchor="end" font-size="19" fill="#7cc0f5">in every direction</text>
+          <circle cx="440" cy="224" r="7" fill="#f3f2eb"/>
+          <line x1="440" y1="231" x2="440" y2="245" stroke="#f3f2eb" stroke-width="3"/>
+          <text x="440" y="272" text-anchor="middle" font-size="19" fill="#f3f2eb">You</text>
+          <text x="290" y="272" text-anchor="middle" font-size="19" fill="#f08a5d">Red keeps going</text>
+        </svg>
+        <figcaption>Sunlight meets an air molecule. Blue light is scattered in many directions, so some of it reaches your eyes from every part of the sky, while red light mostly keeps going straight. Simplified and not to scale.</figcaption>
+      </figure>
       <div class="fact-box">
         <h3>THE SCIENCE IN ONE LINE</h3>
         <div class="fact-number">1 ÷ wavelength⁴</div>
@@ -181,6 +224,6 @@
         <a href="../articles.html#physics">← Back to All Articles</a>
       </p>
     </main>
-    <footer>© 2026 Cosmic Curious · Stay curious.</footer>
+    <footer>© 2026 Cosmic Curious · Stay curious. · <a href="../credits.html">Image credits</a></footer>
   </body>
 </html>

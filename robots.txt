@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jacknguyen0101.github.io/Cosmic-Curious/sitemap.xml

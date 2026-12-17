@@ -91,67 +91,67 @@ nav a:hover {
 }
 
 body[data-article="orbits"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_during_Equinox.jpg?width=1800");
+  --hero-image: url("../images/saturn-during-equinox-1280.webp");
 }
 
 body[data-article="universe"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Hubble_ultra_deep_field_high_rez.jpg?width=1800");
+  --hero-image: url("../images/hubble-ultra-deep-field-high-rez-1280.webp");
 }
 
 body[data-article="black-holes"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87_crop_max_res.jpg?width=1800");
+  --hero-image: url("../images/black-hole-messier-87-crop-max-res-1280.webp");
 }
 
 body[data-article="time"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/International_Space_Station_after_undocking_of_STS-132.jpg?width=1800");
+  --hero-image: url("../images/international-space-station-after-undocking-of-sts-132-1280.webp");
 }
 
 body[data-article="light"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?width=1800");
+  --hero-image: url("../images/the-sun-by-the-atmospheric-imaging-assembly-of-nasa-s-solar-1280.webp");
 }
 
 body[data-article="gravity"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Bruce_McCandless_II_during_EVA_in_1984.jpg?width=1800");
+  --hero-image: url("../images/bruce-mccandless-ii-during-eva-in-1984-1280.webp");
 }
 
 body[data-article="moon"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/FullMoon2010.jpg?width=1800");
+  --hero-image: url("../images/fullmoon2010-1280.webp");
 }
 
 body[data-article="jupiter"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Jupiter_and_its_shrunken_Great_Red_Spot.jpg?width=1800");
+  --hero-image: url("../images/jupiter-and-its-shrunken-great-red-spot-1280.webp");
 }
 
 body[data-article="sun"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?width=1800");
+  --hero-image: url("../images/the-sun-by-the-atmospheric-imaging-assembly-of-nasa-s-solar-1280.webp");
 }
 
 body[data-article="black-hole-fall"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Black_hole_-_Messier_87_crop_max_res.jpg?width=1800");
+  --hero-image: url("../images/black-hole-messier-87-crop-max-res-1280.webp");
 }
 
 body[data-article="gravity-double"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Earth_seen_from_Apollo_17.jpg?width=1800");
+  --hero-image: url("../images/the-earth-seen-from-apollo-17-1280.webp");
 }
 
 body[data-article="earth-stop-spinning"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Earth_seen_from_Apollo_17.jpg?width=1800");
+  --hero-image: url("../images/the-earth-seen-from-apollo-17-1280.webp");
 }
 
 body[data-article="rings"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Saturn_during_Equinox.jpg?width=1800");
+  --hero-image: url("../images/saturn-during-equinox-1280.webp");
 }
 
 body[data-article="sky"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg?width=1800");
+  --hero-image: url("../images/the-sun-by-the-atmospheric-imaging-assembly-of-nasa-s-solar-1280.webp");
 }
 
 body[data-article="absolute-zero"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Boomerang_nebula.jpg?width=1800");
+  --hero-image: url("../images/boomerang-nebula-1280.webp");
 }
 
 body[data-article="antimatter"] {
-  --hero-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/STS-134_closeup_of_AMS-02_in_space_shuttle_Endeavour%27s_payload_bay.jpg?width=1800");
+  --hero-image: url("../images/sts-134-closeup-of-ams-02-in-space-shuttle-endeavour-s-paylo-1280.webp");
 }
 
 .hero-content {
@@ -163,7 +163,7 @@ body[data-article="antimatter"] {
   color: var(--accent);
   text-transform: uppercase;
   letter-spacing: 0.18em;
-  font-size: 0.75rem;
+  font-size: 0.8rem;
   font-weight: 700;
 }
 
@@ -312,7 +312,7 @@ main p {
 .related-card span {
   display: block;
   color: var(--accent);
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -372,4 +372,56 @@ footer {
   html {
     scroll-behavior: auto;
   }
+}
+
+.logo span {
+  color: var(--accent);
+}
+
+footer a {
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+footer a:hover {
+  color: var(--text);
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -64px;
+  z-index: 100;
+  padding: 10px 16px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #081117;
+  font-weight: 700;
+}
+
+.skip-link:focus {
+  top: 12px;
+  text-decoration: none;
+}
+
+.diagram {
+  margin: 32px 0;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 18px 18px 14px;
+}
+
+.diagram svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.diagram figcaption {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.55;
 }
